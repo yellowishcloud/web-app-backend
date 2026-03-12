@@ -16,7 +16,7 @@ def get_conn():
 def healthz():
     return {"ok": True}
 
-# Serve at "/" so your existing nginx config (/api -> proxy_pass http://backend/) works
+# Keep "/" because your frontend nginx does: proxy_pass http://backend.../  (no /api)
 @app.get("/")
 def root():
     with get_conn() as conn:

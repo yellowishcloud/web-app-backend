@@ -8,5 +8,5 @@ COPY main.py .
 RUN useradd -u 10001 -m appuser
 USER 10001
 
-EXPOSE 8080
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8080"]
+EXPOSE 5678
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "5678"]
